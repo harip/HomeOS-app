@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "HomeOS",
+    "slug": "homeos",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "buildNumber": "17",
+      "bundleIdentifier": "com.homeos.scantest",
+      "infoPlist": {
+        "NSCameraUsageDescription": "HomeOS uses the camera and LiDAR to measure rooms. Scans stay on this device unless you share them.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "platforms": [
+      "ios"
+    ],
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "deploymentTarget": "17.0"
+          }
+        }
+      ]
+    ]
+  }
+}
